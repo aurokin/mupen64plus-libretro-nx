@@ -191,6 +191,7 @@ extern "C" void Config_LoadConfig()
 	config.textureFilter.txEnhancementMode = txEnhancementMode;
 	config.textureFilter.txFilterIgnoreBG = txFilterIgnoreBG;
 	config.textureFilter.txHiresEnable = txHiresEnable;
+	config.textureFilter.txDump = getenv("GLN64_TXDUMP") != nullptr ? 1u : 0u;
 	config.textureFilter.txCacheCompression = EnableTxCacheCompression;
 	config.textureFilter.txHiresFullAlphaChannel = txHiresFullAlphaChannel;
 	config.video.fxaa = EnableFXAA;
